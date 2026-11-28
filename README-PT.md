@@ -53,8 +53,8 @@ Card de estatísticas por [LeetCode-Stats-Card](https://github.com/JacobLinCool/
 
 ## Progresso Atual
 
-- **Total de problemas resolvidos:** 1
-- **Último problema:** 1. Two Sum
+- **Total de problemas resolvidos:** 2
+- **Último problema:** 9. Palindrome Number
 
 ## Licença
 
