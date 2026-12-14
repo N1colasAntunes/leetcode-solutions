@@ -53,8 +53,8 @@ Card de estatísticas por [LeetCode-Stats-Card](https://github.com/JacobLinCool/
 
 ## Progresso Atual
 
-- **Total de problemas resolvidos:** 2
-- **Último problema:** 9. Palindrome Number
+- **Total de problemas resolvidos:** 3
+- **Último problema:** 13. Roman to Integer
 
 ## Licença
 
