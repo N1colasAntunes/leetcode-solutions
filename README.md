@@ -53,8 +53,8 @@ Stats card by [LeetCode-Stats-Card](https://github.com/JacobLinCool/LeetCode-Sta
 
 ## Current Progress
 
-- **Total problems solved:** 2
-- **Last problem:** 9. Palindrome Number
+- **Total problems solved:** 3
+- **Last problem:** 13. Roman to Integer
 
 ## License
 
